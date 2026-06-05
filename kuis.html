@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis - Belajar Python SMA</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-badge">Py</span>
+                <span class="brand-text">Belajar Python SMA</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="kuis.html" class="active">Kuis</a>
+                <a href="latihan.html">Latihan</a>
+                <a href="compiler.html">Python Compiler</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="button button-secondary" type="button">Dark Mode</button>
+            </div>
+        </div>
+    </header>
+    <main>
+
+<section class="page-head">
+    <div class="container">
+        <h1>Kuis Python</h1>
+        <p class="hero-description tight">
+            Jawab kuis singkat ini untuk mengecek pemahamanmu tentang dasar Python.
+            Skor pilihan ganda akan dihitung otomatis, sedangkan jawaban esai bisa direview bersama guru.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <form id="quizForm" class="quiz-form">
+            <div class="quiz-grid">
+                <article class="quiz-card feature-pink">
+                    <h2 class="quiz-title">1. Pengenalan Python (Pilihan Ganda)</h2>
+                    <p class="quiz-question">
+                        Manakah pernyataan yang <strong>paling tepat</strong> tentang Python?
+                    </p>
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="A">
+                        A. Python hanya bisa digunakan untuk membuat game.
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="B">
+                        B. Python sulit dibaca karena banyak tanda kurung.
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="C" data-correct="true">
+                        C. Python adalah bahasa pemrograman yang sintaksnya sederhana dan mudah dibaca.
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="D">
+                        D. Python hanya bisa dijalankan di handphone.
+                    </label>
+                </article>
+
+                <article class="quiz-card feature-teal">
+                    <h2 class="quiz-title">2. Variabel (Pilihan Ganda)</h2>
+                    <p class="quiz-question">
+                        Kode mana yang <strong>benar</strong> untuk menyimpan nama siswa di variabel?
+                    </p>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="A" data-correct="true">
+                        A. <code>nama = "Andi"</code>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="B">
+                        B. <code>var nama : "Andi"</code>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="C">
+                        C. <code>string nama = Andi;</code>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="D">
+                        D. <code>nama &lt;- "Andi"</code>
+                    </label>
+                </article>
+
+                <article class="quiz-card feature-lavender">
+                    <h2 class="quiz-title">3. Percabangan (Pilihan Ganda)</h2>
+                    <p class="quiz-question">
+                        Jika kamu ingin menampilkan "Lulus" saat nilai &ge; 75, potongan kode mana yang tepat?
+                    </p>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="A">
+                        A. <code>if nilai &gt; 75: print("Lulus")</code>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="B" data-correct="true">
+                        B. <code>if nilai &gt;= 75: print("Lulus")</code>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="C">
+                        C. <code>if (nilai &gt;= 75) {"Lulus"}</code>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="D">
+                        D. <code>if nilai =&gt; 75: print("Lulus")</code>
+                    </label>
+                </article>
+
+                <article class="quiz-card feature-peach">
+                    <h2 class="quiz-title">4. Input &amp; Output (Esai Pendek)</h2>
+                    <p class="quiz-question">
+                        Jelaskan dengan bahasamu sendiri apa yang dimaksud dengan <strong>input</strong> dan
+                        <strong>output</strong> dalam program Python. Beri contoh singkat.
+                    </p>
+                    <textarea name="q4" class="quiz-textarea" rows="5" placeholder="Tulis jawaban esai di sini..."></textarea>
+                </article>
+
+                <article class="quiz-card feature-cream">
+                    <h2 class="quiz-title">5. Function Sederhana (Esai Pendek)</h2>
+                    <p class="quiz-question">
+                        Tuliskan contoh function sederhana di Python yang menerima dua angka lalu mengembalikan hasil penjumlahan.
+                        Jelaskan kapan function seperti itu bermanfaat.
+                    </p>
+                    <textarea name="q5" class="quiz-textarea" rows="5" placeholder="Tulis jawaban esai di sini..."></textarea>
+                </article>
+            </div>
+
+            <div class="quiz-actions">
+                <button type="submit" class="button button-primary">Kirim Jawaban</button>
+                <button type="reset" class="button button-secondary" id="quizReset">Reset</button>
+            </div>
+        </form>
+
+        <div id="quizResult" class="quiz-result" hidden>
+            <div class="quiz-result-card">
+                <h2 class="section-title">Hasil Kuis</h2>
+                <p class="quiz-score-text">
+                    Skor pilihan ganda kamu:
+                    <span id="quizScoreBadge" class="quiz-score-badge">0 / 3</span>
+                </p>
+                <p id="quizFeedback" class="quiz-feedback"></p>
+
+                <div class="quiz-essay-summary">
+                    <h3>Ringkasan Jawaban Esai</h3>
+                    <p class="quiz-essay-note">
+                        Bagian ini bisa digunakan guru untuk menilai manual dan memberi catatan.
+                    </p>
+                    <div class="quiz-essay-grid">
+                        <div>
+                            <h4>Soal 4 – Input &amp; Output</h4>
+                            <pre id="essayQ4" class="quiz-essay-view"></pre>
+                        </div>
+                        <div>
+                            <h4>Soal 5 – Function Sederhana</h4>
+                            <pre id="essayQ5" class="quiz-essay-view"></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Belajar Python SMA. Dibuat untuk pembelajaran dasar pemrograman Python.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

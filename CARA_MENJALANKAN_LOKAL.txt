@@ -1,0 +1,72 @@
+PANDUAN MENJALANKAN & DEPLOY WEBSITE
+====================================
+
+Project:
+- Nama folder: mp_python
+- Lokasi: C:\laragon\www\mp_python
+- Teknologi: HTML statis, CSS, JavaScript (tanpa PHP, tanpa database)
+
+
+1) MENJALANKAN SECARA LOKAL
+---------------------------
+Opsi A — Buka langsung di browser:
+- Double-click file index.html
+
+Opsi B — Pakai server lokal sederhana (disarankan):
+1. Buka terminal / PowerShell.
+2. Masuk ke folder project:
+   cd C:\laragon\www\mp_python
+3. Jalankan salah satu perintah berikut:
+
+   Python 3:
+   python -m http.server 8000
+
+   PHP (jika terinstall):
+   php -S 127.0.0.1:8000
+
+4. Buka browser:
+   http://127.0.0.1:8000
+
+
+2) URL HALAMAN
+--------------
+- Home:            http://127.0.0.1:8000/index.html
+- Materi:          http://127.0.0.1:8000/materi.html
+- Kuis:            http://127.0.0.1:8000/kuis.html
+- Latihan:         http://127.0.0.1:8000/latihan.html
+- Python Compiler: http://127.0.0.1:8000/compiler.html
+
+
+3) DEPLOY KE GITHUB PAGES (GRATIS)
+----------------------------------
+1. Buat repository baru di GitHub.
+2. Upload semua file project ke repository.
+3. Buka Settings → Pages.
+4. Source: pilih branch "main" (atau "master"), folder "/ (root)".
+5. Klik Save.
+6. Tunggu beberapa menit, lalu buka URL:
+   https://<username>.github.io/<nama-repo>/
+
+Catatan:
+- File .nojekyll sudah disertakan agar GitHub Pages tidak memproses Jekyll.
+- Compiler memakai OneCompiler (perlu koneksi internet).
+
+
+4) HOSTING STATIS LAIN (GRATIS)
+-------------------------------
+Website ini juga bisa di-deploy ke:
+- Netlify (drag & drop folder)
+- Vercel (static)
+- Cloudflare Pages
+
+Cukup upload seluruh isi folder project.
+
+
+5) CATATAN FITUR
+----------------
+- Kuis & Latihan: berjalan di browser (JavaScript).
+- Python Compiler: embed OneCompiler (perlu internet).
+- Tidak ada backend atau database.
+
+
+Selesai.

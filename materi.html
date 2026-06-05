@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi - Belajar Python SMA</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-badge">Py</span>
+                <span class="brand-text">Belajar Python SMA</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="materi.html" class="active">Materi</a>
+                <a href="kuis.html">Kuis</a>
+                <a href="latihan.html">Latihan</a>
+                <a href="compiler.html">Python Compiler</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="button button-secondary" type="button">Dark Mode</button>
+            </div>
+        </div>
+    </header>
+    <main>
+
+<section class="page-head">
+    <div class="container">
+        <h1>Materi Python Dasar</h1>
+        <p class="hero-description tight">
+            Pelajari topik dari yang paling awal sampai kamu bisa menulis program Python sederhana.
+            Klik kartu topik untuk melompat ke bagian ringkasan + contoh kode.
+        </p>
+
+        <div class="notice-card">
+            <p>
+                Urutan ini dibuat supaya kamu tidak bingung: konsep → contoh → pemahaman.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Topik yang akan kamu pelajari</h2>
+        <div class="feature-grid">
+            <a class="feature-card materi-card-link feature-pink" href="#pengenalan-python">
+                <span class="badge-pill">Topik 1</span>
+                <h3>Pengenalan Python</h3>
+                <p>Kenalan dengan Python: cara kerja dasar dan contoh program pertama.</p>
+            </a>
+            <a class="feature-card materi-card-link feature-teal" href="#variabel">
+                <span class="badge-pill">Topik 2</span>
+                <h3>Variabel</h3>
+                <p>Simpan data pakai variabel, lalu pakai lagi kapan saja.</p>
+            </a>
+            <a class="feature-card materi-card-link feature-lavender" href="#tipe-data">
+                <span class="badge-pill">Topik 3</span>
+                <h3>Tipe Data</h3>
+                <p>Pahami jenis data: teks, angka, dan bagaimana Python membacanya.</p>
+            </a>
+            <a class="feature-card materi-card-link feature-peach" href="#input-output">
+                <span class="badge-pill">Topik 4</span>
+                <h3>Input Output</h3>
+                <p>Baca input dari pengguna dan tampilkan hasilnya.</p>
+            </a>
+            <a class="feature-card materi-card-link feature-ochre" href="#operator">
+                <span class="badge-pill">Topik 5</span>
+                <h3>Operator</h3>
+                <p>Operasikan data dengan aritmatika, perbandingan, dan logika.</p>
+            </a>
+            <a class="feature-card materi-card-link feature-cream" href="#percabangan">
+                <span class="badge-pill">Topik 6</span>
+                <h3>Percabangan</h3>
+                <p>Atur alur program dengan kondisi if/else.</p>
+            </a>
+            <a class="feature-card materi-card-link feature-pink" href="#perulangan">
+                <span class="badge-pill">Topik 7</span>
+                <h3>Perulangan</h3>
+                <p>Jalankan pekerjaan berulang dengan for/while.</p>
+            </a>
+            <a class="feature-card materi-card-link feature-teal" href="#function-sederhana">
+                <span class="badge-pill">Topik 8</span>
+                <h3>Function sederhana</h3>
+                <p>Bagi program menjadi fungsi agar lebih rapi dan bisa dipakai ulang.</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="section" aria-label="Ringkasan materi per topik">
+    <div class="container">
+        <div id="pengenalan-python" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-pink"></span>
+                    <div>
+                        <h3 class="materi-detail-title">1. Pengenalan Python</h3>
+                        <p class="materi-detail-subtitle">Python adalah bahasa pemrograman yang mudah dibaca. Kamu bisa menjalankan perintah sederhana, mencetak output, dan mulai membangun program dari potongan kecil.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>print('Halo, Python!')</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div id="variabel" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-teal"></span>
+                    <div>
+                        <h3 class="materi-detail-title">2. Variabel</h3>
+                        <p class="materi-detail-subtitle">Variabel adalah nama untuk menyimpan nilai. Dengan variabel, kamu bisa mengatur data seperti angka dan teks, lalu menampilkannya ke layar.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>nama = 'Siswa SMA'
+umur = 17
+print(nama)
+print(umur)</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div id="tipe-data" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-lavender"></span>
+                    <div>
+                        <h3 class="materi-detail-title">3. Tipe Data</h3>
+                        <p class="materi-detail-subtitle">Setiap nilai punya tipe data. Memahami tipe data penting karena memengaruhi operasi yang bisa dilakukan dan hasil perhitungannya.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>umur = 17
+nama = 'Andi'
+print(type(umur))
+print(type(nama))</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div id="input-output" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-peach"></span>
+                    <div>
+                        <h3 class="materi-detail-title">4. Input Output</h3>
+                        <p class="materi-detail-subtitle">Input mengubah data dari pengguna menjadi nilai program. Output menampilkan hasil agar bisa dipahami manusia.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>nama = input('Masukkan nama: ')
+print('Halo', nama)</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div id="operator" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-ochre"></span>
+                    <div>
+                        <h3 class="materi-detail-title">5. Operator</h3>
+                        <p class="materi-detail-subtitle">Operator membantu kamu melakukan perhitungan dan keputusan sederhana. Contohnya menjumlahkan angka, mengecek benar/salah, dan menggabungkan kondisi.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>a = 5
+b = 2
+print('a + b =', a + b)
+print('a &gt; b ?', a &gt; b)</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div id="percabangan" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-cream"></span>
+                    <div>
+                        <h3 class="materi-detail-title">6. Percabangan</h3>
+                        <p class="materi-detail-subtitle">Percabangan membuat program memilih jalan yang berbeda berdasarkan syarat. Saat syarat terpenuhi, blok tertentu akan dijalankan.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>nilai = int(input('Nilai (0-100): '))
+if nilai &gt;= 75:
+    print('Lulus')
+else:
+    print('Belum lulus')</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div id="perulangan" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-pink"></span>
+                    <div>
+                        <h3 class="materi-detail-title">7. Perulangan</h3>
+                        <p class="materi-detail-subtitle">Perulangan berguna ketika kamu perlu melakukan tugas yang sama berkali-kali. Contoh: menghitung, menampilkan deret, atau memproses daftar.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>for i in range(3):
+    print('Pengulangan ke-', i)</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div id="function-sederhana" class="materi-detail">
+            <div class="materi-detail-card">
+                <div class="materi-detail-head">
+                    <span class="materi-blob feature-teal"></span>
+                    <div>
+                        <h3 class="materi-detail-title">8. Function sederhana</h3>
+                        <p class="materi-detail-subtitle">Function adalah cara mengemas tugas menjadi blok yang diberi nama. Kamu cukup memanggilnya saat dibutuhkan, tanpa menulis ulang dari awal.</p>
+                    </div>
+                </div>
+                <div class="code-block">
+                    <div class="code-block-label">Contoh Kode</div>
+                    <pre><code>def tambah(a, b):
+    return a + b
+
+print(tambah(2, 3))</code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Belajar Python SMA. Dibuat untuk pembelajaran dasar pemrograman Python.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

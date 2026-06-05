@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan - Belajar Python SMA</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-badge">Py</span>
+                <span class="brand-text">Belajar Python SMA</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="kuis.html">Kuis</a>
+                <a href="latihan.html" class="active">Latihan</a>
+                <a href="compiler.html">Python Compiler</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="button button-secondary" type="button">Dark Mode</button>
+            </div>
+        </div>
+    </header>
+    <main>
+
+<section class="page-head">
+    <div class="container">
+        <h1>Latihan Bertahap</h1>
+        <p class="hero-description tight">
+            Kerjakan 10 latihan berikut satu per satu. Kamu bisa maju/mundur, melihat progres, dan mendapatkan skor otomatis untuk soal pilihan ganda.
+            Jawaban esai disiapkan untuk review manual.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="exercise-shell" id="exerciseShell" data-total="10">
+            <div class="exercise-top">
+                <div class="exercise-meta">
+                    <span class="badge-pill" id="exerciseStepLabel">Langkah 1 / 10</span>
+                    <span class="exercise-topic" id="exerciseTopic">Topik</span>
+                </div>
+                <div class="exercise-progress" aria-label="Progress latihan">
+                    <div class="exercise-progress-bar" id="exerciseProgressBar" style="width: 10%;"></div>
+                </div>
+            </div>
+
+            <form id="exerciseForm" class="exercise-form">
+                <article class="exercise-card feature-pink" data-step="1" data-type="mc" data-topic="Pengenalan Python" data-has-mc="true">
+                    <h2 class="exercise-title">1. Pengenalan Python</h2>
+                    <p class="exercise-question">Fungsi dari perintah <code>print()</code> adalah...</p>
+                    <div class="exercise-options" role="group" aria-label="Pilihan jawaban">
+                        <label class="exercise-option">
+                            <input type="radio" name="ex1" value="A">
+                            <span>A. Mengambil input dari pengguna</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex1" value="B" data-correct="true">
+                            <span>B. Menampilkan output ke layar</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex1" value="C">
+                            <span>C. Membuat variabel baru secara otomatis</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex1" value="D">
+                            <span>D. Menghentikan program</span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="exercise-card feature-teal" data-step="2" data-type="mc" data-topic="Variabel" data-has-mc="true" hidden>
+                    <h2 class="exercise-title">2. Variabel</h2>
+                    <p class="exercise-question">Manakah penulisan variabel yang benar di Python?</p>
+                    <div class="exercise-options" role="group" aria-label="Pilihan jawaban">
+                        <label class="exercise-option">
+                            <input type="radio" name="ex2" value="A">
+                            <span>A. <code>2nama = "Ani"</code></span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex2" value="B" data-correct="true">
+                            <span>B. <code>nama_siswa = "Ani"</code></span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex2" value="C">
+                            <span>C. <code>nama-siswa = "Ani"</code></span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex2" value="D">
+                            <span>D. <code>var nama = "Ani"</code></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="exercise-card feature-lavender" data-step="3" data-type="essay" data-topic="Tipe Data" hidden>
+                    <h2 class="exercise-title">3. Tipe Data</h2>
+                    <p class="exercise-question">Sebutkan minimal 3 tipe data dasar di Python, dan beri contoh nilai untuk masing-masing.</p>
+                    <textarea name="ex3" class="exercise-textarea" rows="7" placeholder="Contoh:
+- int: 10
+- str: &quot;Halo&quot;
+- bool: True"></textarea>
+                </article>
+
+                <article class="exercise-card feature-peach" data-step="4" data-type="mc" data-topic="Input Output" data-has-mc="true" hidden>
+                    <h2 class="exercise-title">4. Input Output</h2>
+                    <p class="exercise-question">Apa yang dihasilkan oleh kode berikut?<br><code>nama = input("Nama: ")</code></p>
+                    <div class="exercise-options" role="group" aria-label="Pilihan jawaban">
+                        <label class="exercise-option">
+                            <input type="radio" name="ex4" value="A">
+                            <span>A. Menampilkan nama tanpa meminta input</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex4" value="B" data-correct="true">
+                            <span>B. Meminta pengguna mengetik, lalu menyimpan hasilnya ke variabel <code>nama</code></span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex4" value="C">
+                            <span>C. Mengubah nilai <code>nama</code> menjadi angka</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex4" value="D">
+                            <span>D. Menghapus variabel <code>nama</code></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="exercise-card feature-ochre" data-step="5" data-type="mc" data-topic="Operator" data-has-mc="true" hidden>
+                    <h2 class="exercise-title">5. Operator</h2>
+                    <p class="exercise-question">Jika <code>a = 5</code> dan <code>b = 2</code>, nilai dari <code>a % b</code> adalah...</p>
+                    <div class="exercise-options" role="group" aria-label="Pilihan jawaban">
+                        <label class="exercise-option">
+                            <input type="radio" name="ex5" value="A">
+                            <span>A. 2</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex5" value="B">
+                            <span>B. 2.5</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex5" value="C" data-correct="true">
+                            <span>C. 1</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex5" value="D">
+                            <span>D. 0</span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="exercise-card feature-cream" data-step="6" data-type="essay" data-topic="Percabangan" hidden>
+                    <h2 class="exercise-title">6. Percabangan</h2>
+                    <p class="exercise-question">Buatlah contoh kode <code>if</code> yang mengecek apakah angka <code>n</code> adalah genap atau ganjil.</p>
+                    <textarea name="ex6" class="exercise-textarea" rows="7" placeholder="Petunjuk:
+Gunakan operator % (modulo)
+if n % 2 == 0: ..."></textarea>
+                </article>
+
+                <article class="exercise-card feature-pink" data-step="7" data-type="mc" data-topic="Perulangan" data-has-mc="true" hidden>
+                    <h2 class="exercise-title">7. Perulangan</h2>
+                    <p class="exercise-question">Perulangan <code>for i in range(3)</code> akan menjalankan blok sebanyak...</p>
+                    <div class="exercise-options" role="group" aria-label="Pilihan jawaban">
+                        <label class="exercise-option">
+                            <input type="radio" name="ex7" value="A">
+                            <span>A. 1 kali</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex7" value="B">
+                            <span>B. 2 kali</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex7" value="C" data-correct="true">
+                            <span>C. 3 kali</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex7" value="D">
+                            <span>D. 4 kali</span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="exercise-card feature-teal" data-step="8" data-type="mc" data-topic="Function sederhana" data-has-mc="true" hidden>
+                    <h2 class="exercise-title">8. Function sederhana</h2>
+                    <p class="exercise-question">Apa fungsi dari kata kunci <code>return</code> di dalam function?</p>
+                    <div class="exercise-options" role="group" aria-label="Pilihan jawaban">
+                        <label class="exercise-option">
+                            <input type="radio" name="ex8" value="A">
+                            <span>A. Mengulang function dari awal</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex8" value="B" data-correct="true">
+                            <span>B. Mengembalikan nilai keluar dari function</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex8" value="C">
+                            <span>C. Mencetak nilai ke layar</span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex8" value="D">
+                            <span>D. Membuat variabel global</span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="exercise-card feature-lavender" data-step="9" data-type="essay" data-topic="Latihan kecil" hidden>
+                    <h2 class="exercise-title">9. Latihan kecil</h2>
+                    <p class="exercise-question">Tuliskan program sederhana yang meminta input nama dan umur, lalu menampilkan kalimat: "Halo &lt;nama&gt;, umur kamu &lt;umur&gt; tahun."</p>
+                    <textarea name="ex9" class="exercise-textarea" rows="7" placeholder="Tulis kode Python lengkap di sini..."></textarea>
+                </article>
+
+                <article class="exercise-card feature-peach" data-step="10" data-type="mc" data-topic="Review" data-has-mc="true" hidden>
+                    <h2 class="exercise-title">10. Review</h2>
+                    <p class="exercise-question">Manakah penulisan pemanggilan function yang benar?</p>
+                    <div class="exercise-options" role="group" aria-label="Pilihan jawaban">
+                        <label class="exercise-option">
+                            <input type="radio" name="ex10" value="A">
+                            <span>A. <code>tambah[2,3]</code></span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex10" value="B" data-correct="true">
+                            <span>B. <code>tambah(2, 3)</code></span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex10" value="C">
+                            <span>C. <code>call tambah 2 3</code></span>
+                        </label>
+                        <label class="exercise-option">
+                            <input type="radio" name="ex10" value="D">
+                            <span>D. <code>tambah{2,3}</code></span>
+                        </label>
+                    </div>
+                </article>
+
+                <div class="exercise-actions">
+                    <button type="button" class="button button-secondary" id="exercisePrev">Sebelumnya</button>
+                    <button type="button" class="button button-primary" id="exerciseNext">Berikutnya</button>
+                    <button type="submit" class="button button-primary" id="exerciseFinish" hidden>Selesai &amp; Lihat Hasil</button>
+                </div>
+            </form>
+
+            <div class="exercise-result" id="exerciseResult" hidden>
+                <div class="quiz-result-card">
+                    <h2 class="section-title">Hasil Latihan</h2>
+                    <p class="quiz-score-text">
+                        Skor pilihan ganda kamu:
+                        <span id="exerciseScoreBadge" class="quiz-score-badge">0 / 0</span>
+                    </p>
+                    <p id="exerciseFeedback" class="quiz-feedback"></p>
+
+                    <div class="quiz-essay-summary">
+                        <h3>Ringkasan Jawaban Esai</h3>
+                        <p class="quiz-essay-note">
+                            Bagian ini disiapkan untuk review manual.
+                        </p>
+                        <div id="exerciseEssayList" class="exercise-essay-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Belajar Python SMA. Dibuat untuk pembelajaran dasar pemrograman Python.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
